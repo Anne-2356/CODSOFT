@@ -1,0 +1,50 @@
+package task2;
+
+import java.io.BufferedReader;
+import java.io.InputStreamReader;
+import java.io.IOException;
+
+public class stu{
+    public static void main(String[] args) throws IOException {
+    	String name,rollnum;
+    	int m1,m2,m3,total;   	
+        BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
+        System.out.print("Enter Student Name: ");
+        name = br.readLine();
+        System.out.print("Enter Student RollNo: ");
+        rollnum = br.readLine();
+        System.out.print("Enter Mark1: ");
+        m1 = Integer.parseInt(br.readLine());
+        System.out.print("Enter Mark2: ");
+        m2 = Integer.parseInt(br.readLine());
+        System.out.print("Enter Mark3: ");
+        m3 = Integer.parseInt(br.readLine());
+        total = m1+m2+m3;      
+        double avg = (double) total / 3;
+        char grade;
+        if (avg >= 85) {
+            grade = 'A';
+        } 
+        else if (avg >= 60) {
+            grade = 'B';
+        } 
+        else if (avg >= 40) {
+            grade = 'C';
+        } 
+        else {
+            grade = 'D';
+        } 
+
+        System.out.println("\n----- Results -----");
+        System.out.println("Student Name: " + name);
+        System.out.println("Student Rollo: " + rollnum);
+        System.out.println("Mark1: " + m1);
+        System.out.println("Mark2: " + m2);
+        System.out.println("Mark3: " + m3);
+        System.out.println("\nTotal Marks: " + total);
+        System.out.println("Average Percentage: " + avg + "%");
+        System.out.println("\nGrade: " + grade);
+        System.out.println("---------------------");
+    }
+}
+
